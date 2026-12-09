@@ -11,7 +11,7 @@ class Solution {
             } else {
                 count0++;
             }
-            while (!(count0 <=k) && !(count1 <= k)) {
+            while (count0 >k && count1 > k) {
                 if (s.charAt(l) == '1') {
                     count1--;
                 } else {
