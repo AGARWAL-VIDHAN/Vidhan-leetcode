@@ -3,23 +3,24 @@ class Solution {
         int l=0;
         int r=0;
         int maxlen=0;
-        int[] arr=new int[2];
+        int t=0;
+        int f=0;
         int maxf=0;
         while(r<answerKey.length()){
             if(answerKey.charAt(r)=='T'){
-                arr[0]++;
-                maxf=Math.max(maxf,arr[0]);
+                t++;
+                maxf=Math.max(maxf,t);
             }
             else{
-                arr[1]++;
-                maxf=Math.max(maxf,arr[1]);
+                f++;
+                maxf=Math.max(maxf,f);
             }
             if((r-l+1)-maxf>k){
                 if(answerKey.charAt(l)=='T'){
-                    arr[0]--;
+                    t--;
                 }
                 else{
-                    arr[1]--;
+                    f--;
                 }
                 l++;
             }
