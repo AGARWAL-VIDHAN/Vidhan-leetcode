@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3206-alternating-groups-i](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3206-alternating-groups-i) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3285-find-indices-of-stable-mountains](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3285-find-indices-of-stable-mountains) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -600,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2799-count-complete-subarrays-in-an-array](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3206-alternating-groups-i](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3206-alternating-groups-i) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3364-minimum-positive-sum-subarray) |
