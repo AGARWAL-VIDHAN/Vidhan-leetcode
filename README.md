@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/0342-power-of-four) |
 | [0390-elimination-game](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/0390-elimination-game) |
@@ -736,4 +737,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
