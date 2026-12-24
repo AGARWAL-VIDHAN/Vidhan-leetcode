@@ -326,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3746-minimum-string-length-after-balanced-removals](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3813-vowel-consonant-score](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3813-vowel-consonant-score) |
 | [3838-weighted-word-mapping](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2506-count-pairs-of-similar-strings](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 | [3467-transform-array-by-parity](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3467-transform-array-by-parity) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3746-minimum-string-length-after-balanced-removals](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -395,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1006-clumsy-factorial](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/1006-clumsy-factorial) |
 | [2104-sum-of-subarray-ranges](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2487-remove-nodes-from-linked-list](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/2487-remove-nodes-from-linked-list) |
+| [3746-minimum-string-length-after-balanced-removals](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
