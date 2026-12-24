@@ -268,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3813-vowel-consonant-score](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3813-vowel-consonant-score) |
 | [3838-weighted-word-mapping](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3838-weighted-word-mapping) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/AGARWAL-VIDHAN/Vidhan-leetcode/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## String Matching
 |  |
